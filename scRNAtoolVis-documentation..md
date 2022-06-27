@@ -1,6 +1,6 @@
 ## introduction
 
-> This package mainly is used to replot **seurat** default plot and with other interesting functions. I will add other functions in this package in the future.
+> This package mainly is used to replot **seurat** default plot and with other interesting functions. I will add other functions into this package in the future.
 
 ## clusterCornerAxes
 

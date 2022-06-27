@@ -181,6 +181,29 @@ AverageHeatmap(object = pbmc,
 
 ![image](https://user-images.githubusercontent.com/64965509/175778256-87ce45b9-45f7-4a25-ba28-8c8335107bc1.png)
 
+Supporting with your own cluster colors by **annoCol = TRUE** and **myanCol**:
+
+```R
+# change annotation color
+library("scales") 
+library(ggsci)
+
+mycol <- hue_pal()(9)
+mycol1 <- pal_npg()(9)
+
+# plot
+AverageHeatmap(object = pbmc,
+               markerGene = markers$gene,
+               annoCol = TRUE,
+               myanCol = mycol) +
+  AverageHeatmap(object = pbmc,
+                 markerGene = markers$gene,
+                 annoCol = TRUE,
+                 myanCol = mycol1)
+```
+
+![image](https://user-images.githubusercontent.com/64965509/175893503-793f4176-fad3-4699-af2e-e0b76c04a259.png)
+
 ## help
 
 More parameters refer to:

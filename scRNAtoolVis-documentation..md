@@ -204,6 +204,23 @@ AverageHeatmap(object = pbmc,
 
 ![image](https://user-images.githubusercontent.com/64965509/175893503-793f4176-fad3-4699-af2e-e0b76c04a259.png)
 
+## markerVocalno
+
+**markerVocalno** is used to plot vocalnoplot of marker genes:
+
+```R
+test <- system.file("extdata", "pbmc.markers.csv", package = "scRNAtoolVis")
+markers <- read.csv(test)
+
+# plot
+markerVocalno(markers = markers,
+              topn = 5,
+              labelCol = ggsci::pal_npg()(9))
+
+```
+
+![image](https://user-images.githubusercontent.com/64965509/176444372-406a655b-4aeb-4580-a91f-7e2f4b46ace6.png)
+
 ## help
 
 More parameters refer to:

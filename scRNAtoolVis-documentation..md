@@ -146,6 +146,25 @@ FeatureCornerAxes(object = tmp,reduction = 'umap',
 
 ![image](https://user-images.githubusercontent.com/64965509/175820441-5214ce1a-ff41-4905-b779-607a4b5d0f6f.png)
 
+Add circle on clusters:
+
+```R
+# add circle
+clusterCornerAxes(object = tmp,reduction = 'umap',
+                  noSplit = T,
+                  cornerTextSize = 3.5,
+                  themebg = 'bwCorner',
+                  addCircle = TRUE,
+                  cicAlpha = 0.2,
+                  nbin = 200)
+```
+
+![image](https://user-images.githubusercontent.com/64965509/176831881-44d5bc64-1fce-466c-a6e2-fa55512ffda1.png)
+
+Relative parameters to control the circle as follows:
+
+![image](https://user-images.githubusercontent.com/64965509/176832017-996ccf62-2f71-4c19-821d-6155ffe5d540.png)
+
 ## AverageHeatmap
 
 **AverageHeatmap** is used to plot averaged expression cross cluster cells.

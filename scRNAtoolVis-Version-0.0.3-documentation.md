@@ -254,3 +254,15 @@ AverageHeatmap(object = pbmc,
 ```
 
 ![](https://files.mdnice.com/user/15573/133356e7-e018-496b-a484-556a5af93316.png)
+
+You can change heatmap width and height:
+
+```R
+# change heatmap width and height
+AverageHeatmap(object = pbmc,
+               markerGene = markers$gene,
+               clusterAnnoName = F,
+               width = 8,height = 16)
+```
+
+![image](https://user-images.githubusercontent.com/64965509/179779987-bdef794d-ab31-45a5-8ccf-e75903c7dffe.png)

@@ -242,6 +242,32 @@ jjDotPlot(object = pbmc,
 
 ![](https://files.mdnice.com/user/15573/1ea9e756-4416-41cc-8960-fcc2d2708242.png)
 
+## Order
+
+Supply with your own gene or cluster orders to plot:
+
+```R
+# change gene order
+jjDotPlot(object = pbmc,
+          gene = top3pbmc.markers$gene,
+          gene.order = rev(top3pbmc.markers$gene))
+```
+
+![](https://files.mdnice.com/user/15573/37431be0-825a-4522-bac4-146282e40c8f.png)
+
+You should **turn off the ytree** when you change cluster orders:
+
+```R
+# change cluster order
+jjDotPlot(object = pbmc,
+          gene = top3pbmc.markers$gene,
+          gene.order = rev(top3pbmc.markers$gene),
+          cluster.order = 8:0,
+          ytree = F)
+```
+
+![](https://files.mdnice.com/user/15573/677b7407-deeb-4f29-8e12-c93185652913.png)
+
 ## End
 
 More args see:
